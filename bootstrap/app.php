@@ -18,7 +18,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->group('api', [
             EnsureFrontendRequestsAreStateful::class,
             // Use inline throttle: 60 requests per minute
-            'throttle:api',
+            //'throttle:60,1',
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
